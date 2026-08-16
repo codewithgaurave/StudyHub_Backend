@@ -47,24 +47,6 @@ app.get('/', (req, res) => {
     success: true,
     message: '🎓 Welcome to StudyHub REST API Backend!',
     version: '1.0.0',
-    documentation: '/api/v1/health',
-    endpoints: {
-      config: '/api/v1/config',
-      auth: '/api/v1/auth',
-      home: '/api/v1/home',
-      colleges: '/api/v1/colleges',
-      courses: '/api/v1/courses',
-      years: '/api/v1/years',
-      semesters: '/api/v1/semesters',
-      subjects: '/api/v1/subjects',
-      materials: '/api/v1/materials',
-      search: '/api/v1/search',
-      bookmarks: '/api/v1/bookmarks',
-      downloads: '/api/v1/downloads',
-      reports: '/api/v1/reports',
-      notifications: '/api/v1/notifications',
-      admin: '/api/v1/admin',
-    },
   });
 });
 
